@@ -1,0 +1,15 @@
+[package]
+name = "embassy"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+embassy-executor = {
+    version = "0.9.1",
+    features = ["arch-std", "executor-thread"]
+}
+
+embassy-time = {
+    version = "0.5.1",
+    features = ["std"]
+}
